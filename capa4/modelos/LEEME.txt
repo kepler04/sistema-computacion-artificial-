@@ -1,0 +1,5 @@
+Coloque aquí (no van en el repositorio ni en la imagen Docker):
+  ffdn_tdoc_pretrained.pth   pesos oficiales FFDN/TDOC (537 MiB; si falta, se descargan y verifican por SHA-256 al arrancar)
+  capa4_rtm_B_ffdn.pth       checkpoint afinado en RTM (de Drive rtm_runs/)
+  calibracion.json           ya incluido; rellenar checkpoint_sha256:  sha256sum capa4_rtm_B_ffdn.pth
+Al arrancar, prepare_vendor descarga en esta carpeta el código oficial de TDOC (p24_ffdn/, commit fijado, SHA verificado); requiere red la primera vez.

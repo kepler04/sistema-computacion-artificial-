@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.2
+httpx>=0.27
+pillow>=10.4
+pypdfium2>=4.30
+pydantic>=2.7
+numpy>=1.26
+# lectura del texto de la boleta (OCR en CPU, modelos incluidos en el paquete)
+rapidocr_onnxruntime>=1.3

@@ -1,0 +1,18 @@
+# Dependencias de la Capa 4 real en Windows (lo que se instaló en la laptop, 10-dic-2026).
+# torch con CUDA va aparte, ANTES de esta lista:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# jpegio no tiene versión para Windows: se usa jpeglib (rueda incluida en ruedas/) con el adaptador capa4_compat/jpegio.py.
+timm
+segmentation-models-pytorch
+efficientnet-pytorch
+opencv-python-headless
+numpy==1.26.4
+scipy
+scikit-learn
+pyyaml
+fastapi
+uvicorn
+pydantic>=2
+lmdb
+matplotlib
+./ruedas/jpeglib-1.0.2-cp38-abi3-win_amd64.whl

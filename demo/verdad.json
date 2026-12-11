@@ -1,0 +1,253 @@
+{
+ "ab0ebf18d2d4bb33639303e363338d2f6024e9d1812dd3e9588e71245a19e76c": {
+  "archivo": "001_total.jpg",
+  "tipo": "total",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    634,
+    708,
+    110,
+    27
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "1a8407fb486267dd0f6c754aec94ff228fb527165928c42c96d1c40f4d0cfc80": {
+  "archivo": "good_002_autentica.jpg",
+  "tipo": "autentica",
+  "afecta_contenido": false,
+  "regiones": [],
+  "canal": "whatsapp"
+ },
+ "9cf0f0b170ebe00b0ef231cd950bd7dec86191f6da50888c0bab0fb478e28311": {
+  "archivo": "003_fecha.jpg",
+  "tipo": "fecha",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    132,
+    192,
+    128,
+    25
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "43713bfdf2f4cd7b2f3dea769d1d576b307da521d620d534b502d31454f01070": {
+  "archivo": "004_minima.jpg",
+  "tipo": "minima",
+  "afecta_contenido": false,
+  "regiones": [
+   [
+    186,
+    850,
+    66,
+    48
+   ]
+  ],
+  "canal": "web"
+ },
+ "87e060988870f51e43c4f871dd3ce6527d43db2ba2282ba04968b822143b2db9": {
+  "archivo": "005_precio.jpg",
+  "tipo": "precio",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    596,
+    355,
+    68,
+    22
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "9c958283cda803540cdcb1c58e14804df614aad39a40cd39cb49107ee76e6812": {
+  "archivo": "006_cantidad.jpg",
+  "tipo": "cantidad",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    36,
+    391,
+    20,
+    22
+   ]
+  ],
+  "canal": "web"
+ },
+ "06c21a4453899e8bed74c647a488f77545a946043398dc0de416ba4bb151bc4f": {
+  "archivo": "good_007_autentica.jpg",
+  "tipo": "autentica",
+  "afecta_contenido": false,
+  "regiones": [],
+  "canal": "correo"
+ },
+ "6076de87a2eb9db397c3992616f9628042876cefad5a4a9b1c84f0aa1ece5e61": {
+  "archivo": "008_copia_digito.jpg",
+  "tipo": "copia_digito",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    572,
+    673,
+    23,
+    25
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "b2673333cffb678fc68ebcc57d03c71e7934a217cb71dbbe1441d6c3d90fbaf3": {
+  "archivo": "009_linea_agregada.jpg",
+  "tipo": "linea_agregada",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    34,
+    502,
+    672,
+    34
+   ],
+   [
+    594,
+    636,
+    110,
+    27
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "2e7d122f9bb8511007bba96650f333d939e6e2d28bcb6fa360c1beed8fcfe542": {
+  "archivo": "010_empalme.jpg",
+  "tipo": "empalme",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    512,
+    706,
+    114,
+    31
+   ]
+  ],
+  "canal": "correo"
+ },
+ "1f40c69e8f33c6cdfd13591d26c100020d3f85039c7645e740ded3df4d7e2940": {
+  "archivo": "011_minima.jpg",
+  "tipo": "minima",
+  "afecta_contenido": false,
+  "regiones": [
+   [
+    187,
+    778,
+    70,
+    51
+   ]
+  ],
+  "canal": "correo"
+ },
+ "b3bfdd8469dedeb1ccd4bdf8c17136416b9180d18584f105a2b79adbca72e4dd": {
+  "archivo": "good_012_autentica.jpg",
+  "tipo": "autentica",
+  "afecta_contenido": false,
+  "regiones": [],
+  "canal": "whatsapp"
+ },
+ "4dfb00028544721fa932e243b463dd5d573b3f113e5c25450d4b4a4cfbe13ff1": {
+  "archivo": "013_total.jpg",
+  "tipo": "total",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    577,
+    708,
+    127,
+    27
+   ]
+  ],
+  "canal": "web"
+ },
+ "ccc284a58b983c73d30a839189f8bab5a755ae59ac4f43ffa16579136fa5a142": {
+  "archivo": "good_014_autentica.jpg",
+  "tipo": "autentica",
+  "afecta_contenido": false,
+  "regiones": [],
+  "canal": "web"
+ },
+ "06ac7c51f80a104abaaa2e734a4e7b99d13ba662f7c131d99fc6f56b57dd8643": {
+  "archivo": "015_fecha.jpg",
+  "tipo": "fecha",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    132,
+    192,
+    128,
+    25
+   ]
+  ],
+  "canal": "correo"
+ },
+ "67d3fdd1809721701e06782df5fd7c44f3fe36628d4eda06fc4e885302d9f30e": {
+  "archivo": "016_minima.jpg",
+  "tipo": "minima",
+  "afecta_contenido": false,
+  "regiones": [
+   [
+    174,
+    814,
+    68,
+    50
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "21b6768397843c52f9c4234b64a729636e5e3ae8c9ab607af343be646b164b78": {
+  "archivo": "017_precio.jpg",
+  "tipo": "precio",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    664,
+    427,
+    80,
+    22
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "888a80f8e603188055eeb8afe537eb52a204b1f2caccee6e36cffec879fe0fee": {
+  "archivo": "018_cantidad.jpg",
+  "tipo": "cantidad",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    36,
+    355,
+    20,
+    22
+   ]
+  ],
+  "canal": "whatsapp"
+ },
+ "8e84fff91b57ca030b148056597918b760d82eb8b5f6c1fd1f6c595f2851e2f2": {
+  "archivo": "good_019_autentica.jpg",
+  "tipo": "autentica",
+  "afecta_contenido": false,
+  "regiones": [],
+  "canal": "web"
+ },
+ "637e40ce34ad41320a344b3b8e63b424233d7995a6bbbddd4b10abbce5acb466": {
+  "archivo": "020_copia_digito.jpg",
+  "tipo": "copia_digito",
+  "afecta_contenido": true,
+  "regiones": [
+   [
+    612,
+    637,
+    23,
+    25
+   ]
+  ],
+  "canal": "whatsapp"
+ }
+}

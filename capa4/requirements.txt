@@ -1,0 +1,15 @@
+torch>=2.1
+torchvision
+timm
+segmentation-models-pytorch
+efficientnet-pytorch
+opencv-python-headless
+numpy
+scipy
+scikit-learn
+jpegio
+pyyaml
+fastapi
+uvicorn
+pydantic>=2
+lmdb

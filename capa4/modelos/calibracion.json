@@ -1,0 +1,13 @@
+{
+  "etiqueta": "B-it2000-s0",
+  "fecha": "2026-12-09",
+  "checkpoint": "capa4_rtm_B_ffdn.pth",
+  "checkpoint_sha256": null,
+  "conjunto_calibracion": "RTM validación semilla 0, 120 imágenes (40 alteradas / 20 auténticas por bloque)",
+  "temperature": 0.9,
+  "pixel_threshold": 0.65,
+  "doc_threshold_fpr5": 0.895,
+  "doc_threshold_fpr3": null,
+  "modulo1": {"sharpness_min": 150.0, "noise_max": null},
+  "nota": "doc_threshold_fpr5 es el de B (doc_score sin mezclar con el contexto), calibrado sobre 120 auténticos de RTM; con ese umbral el recobrado documental de la FFDN afinada es 0,41-0,45 sobre 600 imágenes (9-dic). Provisional hasta calibrar con auténticos propios. Rellene checkpoint_sha256 con el hash del .pth desplegado."
+}

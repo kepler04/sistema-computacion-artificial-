@@ -1,0 +1,18 @@
+# Capa 4 · v1 — parámetros fijos y configurables (los calibrados van en modelos/calibracion.json)
+device: auto            # auto | cpu | cuda
+tile: 512
+overlap: 64
+max_side: 768
+min_area: 16
+k_context: 12
+max_regiones: 20
+modo_contexto: rescore  # rescore | filter | none   (la Capa 6 puede pasar otro por petición)
+alpha: 0.5              # peso del contexto en rescore, [0.3, 0.7]
+zcut: 0.1               # umbral z del modo filter
+fpr_objetivo: 0.05
+max_bytes: 26214400
+max_lado: 4000
+modelos_dir: modelos
+pesos_tdoc: ffdn_tdoc_pretrained.pth
+checkpoint: capa4_rtm_B_ffdn.pth
+calibracion: calibracion.json

@@ -1,0 +1,17 @@
+.env
+**/__pycache__/
+**/.pytest_cache/
+backend/datos/
+frontend/node_modules/
+frontend/dist/
+capa4/modelos/*.pth
+capa4/modelos/p24_ffdn/
+datos/
+
+# pesos del modelo (537 MB cada uno): van en las Releases de GitHub
+*.pth
+# datasets del equipo (RTM / AIForge): se descargan con su manifiesto, no se redistribuyen
+dataset_original/
+dataset_prueba/
+*.log
+*.parcial

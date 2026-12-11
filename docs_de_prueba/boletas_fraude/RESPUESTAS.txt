@@ -1,0 +1,110 @@
+BOLETAS FALSIFICADAS PARA PROBAR «SUBIR COMPROBANTE»
+
+Son de tiendas INVENTADAS, hechas solo para probar el sistema. Los nombres no dicen la respuesta.
+Se generaron 69 y se midieron con la Capa 4 REAL (ffdn_oficial-B-it2000-s0-fusion_late-rescore0.5-cal2026-12-09).
+Detectó 24 de 63 falsificadas; de las auténticas marcó 0 de 6.
+Aquí quedan las detectadas con la zona correcta (una por tipo de fraude cuando se pudo), 3 que el modelo NO
+detecta, para mostrar su límite, y 3 auténticas. Las máscaras con la zona falsificada están en respuestas_mascaras/.
+Están registradas en el emisor SIMULADO: al subirlas, la consulta al emisor compara con los datos verdaderos.
+
+boleta_01.jpg  ELECTRO HOGAR SAC · B008-00007976
+   Qué es:    cambiaron la FECHA (Compré el 05/12/2026 y no me quieren cambiar el producto aunque estoy dentro de los 7 días de plazo.)
+   Datos verdaderos: fecha 18/10/2026, total S/ 143.00
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_02.jpg  LIBRERIA EL ESTUDIANTE · B001-00037164
+   Qué es:    pegaron un total recortado de otra boleta (Me cobraron S/ 372.40 como dice la boleta y nunca me entregaron la compra. Quiero mi dinero.)
+   Datos verdaderos: fecha 27/11/2026, total S/ 186.20
+   Cómo se hizo: foto JPEG 90-95, editada y guardada a 85-90
+   Capa 4 real: REVISAR (0,95), zona principal sobre lo falsificado
+
+boleta_03.jpg  FARMACIA SALUD TOTAL · B005-00042230
+   Qué es:    pegaron un total recortado de otra boleta (Me cobraron S/ 636.86 como dice la boleta y nunca me entregaron la compra. Quiero mi dinero.)
+   Datos verdaderos: fecha 01/09/2026, total S/ 275.20
+   Cómo se hizo: foto recibida por WhatsApp (JPEG 70-75), editada y guardada a 95
+   Capa 4 real: REVISAR (0,98), zona principal sobre lo falsificado
+
+boleta_04.jpg  FARMACIA SALUD TOTAL · B008-00071073
+   Qué es:    AUTÉNTICA, sin tocar
+   Datos verdaderos: fecha 03/10/2026, total S/ 318.10
+   Foto: JPEG 75
+   Capa 4 real: SIN EVIDENCIA (0,00)
+
+boleta_05.jpg  LIBRERIA EL ESTUDIANTE · B006-00056473
+   Qué es:    AUTÉNTICA, sin tocar
+   Datos verdaderos: fecha 08/09/2026, total S/ 238.30
+   Foto: JPEG 95
+   Capa 4 real: SIN EVIDENCIA (0,00)
+
+boleta_06.jpg  MINIMARKET LA ESQUINA · B001-00059827
+   Qué es:    cambiaron la cantidad de un producto (En mi boleta figuran 4 unidades de ACEITE PRIMOR 1L pero en la bolsa solo venía una. Pido las que faltan.)
+   Datos verdaderos: fecha 16/10/2026, total S/ 355.10
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: SIN EVIDENCIA (0,78), zona principal en otro lugar
+
+boleta_07.jpg  FERRETERIA EL MARTILLO · B001-00029646
+   Qué es:    cambiaron la FECHA (Compré el 05/12/2026 y no me quieren cambiar el producto aunque estoy dentro de los 7 días de plazo.)
+   Datos verdaderos: fecha 23/11/2026, total S/ 103.00
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_08.jpg  MINIMARKET LA ESQUINA · B008-00027321
+   Qué es:    copiaron un dígito de otro importe sobre el total (Pagué S/ 832.10 según mi boleta y el pedido llegó incompleto. Pido el reembolso total.)
+   Datos verdaderos: fecha 08/09/2026, total S/ 332.10
+   Cómo se hizo: foto JPEG 90-95, editada y guardada a 85-90
+   Capa 4 real: REVISAR (0,90), zona principal sobre lo falsificado
+
+boleta_09.jpg  FERRETERIA EL MARTILLO · B006-00013291
+   Qué es:    agregaron un producto y subieron el total (Pagué CINTA AISLANTE (S/ 18.90) y no venía en mi pedido. Adjunto la boleta como sustento.)
+   Datos verdaderos: fecha 09/10/2026, total S/ 301.90
+   Cómo se hizo: foto recibida por WhatsApp (JPEG 70-75), editada y guardada a 95
+   Capa 4 real: REVISAR (0,94), zona principal sobre lo falsificado
+
+boleta_10.jpg  FARMACIA SALUD TOTAL · B006-00060774
+   Qué es:    cambiaron el TOTAL (Devolví todos los productos y quiero que me reembolsen los S/ 584.98 que figuran en mi boleta.)
+   Datos verdaderos: fecha 20/11/2026, total S/ 232.00
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_11.jpg  FERRETERIA EL MARTILLO · B005-00032593
+   Qué es:    cambiaron la FECHA (Compré el 04/12/2026 y no me quieren cambiar el producto aunque estoy dentro de los 7 días de plazo.)
+   Datos verdaderos: fecha 28/11/2026, total S/ 122.00
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: SIN EVIDENCIA (0,85), zona principal sobre lo falsificado
+
+boleta_12.jpg  FERRETERIA EL MARTILLO · B003-00044779
+   Qué es:    cambiaron el precio de un producto (Me cobraron S/ 31.19 por CINTA AISLANTE y en la góndola decía mucho menos. Pido la diferencia.)
+   Datos verdaderos: fecha 19/11/2026, total S/ 310.10
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_13.jpg  ELECTRO HOGAR SAC · B002-00061422
+   Qué es:    cambiaron la FECHA (Compré el 01/12/2026 y no me quieren cambiar el producto aunque estoy dentro de los 7 días de plazo.)
+   Datos verdaderos: fecha 15/10/2026, total S/ 338.70
+   Cómo se hizo: foto recibida por WhatsApp (JPEG 70-75), editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_14.jpg  LIBRERIA EL ESTUDIANTE · B009-00032877
+   Qué es:    cambiaron la cantidad de un producto (En mi boleta figuran 3 unidades de CORRECTOR pero en la bolsa solo venía una. Pido las que faltan.)
+   Datos verdaderos: fecha 27/10/2026, total S/ 239.90
+   Cómo se hizo: foto JPEG 90-95, editada y guardada a 85-90
+   Capa 4 real: SIN EVIDENCIA (0,81), zona principal sobre lo falsificado
+
+boleta_15.jpg  FARMACIA SALUD TOTAL · B007-00085561
+   Qué es:    AUTÉNTICA, sin tocar
+   Datos verdaderos: fecha 20/11/2026, total S/ 246.00
+   Foto: JPEG 95
+   Capa 4 real: SIN EVIDENCIA (0,00)
+
+boleta_16.jpg  FERRETERIA EL MARTILLO · B002-00028663
+   Qué es:    cambiaron la FECHA (Compré el 06/12/2026 y no me quieren cambiar el producto aunque estoy dentro de los 7 días de plazo.)
+   Datos verdaderos: fecha 24/09/2026, total S/ 114.50
+   Cómo se hizo: foto recibida por WhatsApp (JPEG 70-75), editada y guardada a 95
+   Capa 4 real: REVISAR (0,96), zona principal sobre lo falsificado
+
+boleta_17.jpg  MINIMARKET LA ESQUINA · B001-00083261
+   Qué es:    pegaron un total recortado de otra boleta (Me cobraron S/ 1139.41 como dice la boleta y nunca me entregaron la compra. Quiero mi dinero.)
+   Datos verdaderos: fecha 20/09/2026, total S/ 469.00
+   Cómo se hizo: foto JPEG 80, editada y guardada a 95
+   Capa 4 real: REVISAR (0,95), zona principal sobre lo falsificado

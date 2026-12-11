@@ -1,0 +1,108 @@
+{
+ "model_version": "ffdn_oficial-B-it2000-s0-fusion_late-rescore0.5-cal2026-12-09",
+ "url": "http://127.0.0.1:8000",
+ "carpeta": "..\\dataset_prueba",
+ "n": 60,
+ "dct_aproximada": 0,
+ "segundos_medio": 0.98,
+ "por_tipo": {
+  "AIForge_v2/cord": {
+   "n": 6,
+   "a_revision": 1,
+   "principal_acierta": 4,
+   "con_mascara": 5,
+   "iou_medio": 0.401,
+   "f1_medio": 0.462
+  },
+  "AIForge_v2/sroie": {
+   "n": 6,
+   "a_revision": 2,
+   "principal_acierta": 2,
+   "con_mascara": 3,
+   "iou_medio": 0.089,
+   "f1_medio": 0.139
+  },
+  "AIForge_v2/wildreceipt": {
+   "n": 6,
+   "a_revision": 1,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.284,
+   "f1_medio": 0.307
+  },
+  "AIForge_v2/xfund": {
+   "n": 2,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 0,
+   "iou_medio": 0.0,
+   "f1_medio": 0.0
+  },
+  "RTM/cover": {
+   "n": 5,
+   "a_revision": 1,
+   "principal_acierta": 4,
+   "con_mascara": 4,
+   "iou_medio": 0.316,
+   "f1_medio": 0.418
+  },
+  "RTM/inpaint": {
+   "n": 5,
+   "a_revision": 1,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.269,
+   "f1_medio": 0.318
+  },
+  "RTM/insert": {
+   "n": 5,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 1,
+   "iou_medio": 0.0,
+   "f1_medio": 0.0
+  },
+  "SINTETICOS_FINANCIEROS_NO_DOCTAMPER/sintetico": {
+   "n": 20,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 3,
+   "iou_medio": 0.0,
+   "f1_medio": 0.0
+  },
+  "autentica": {
+   "n": 5,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 0,
+   "iou_medio": null,
+   "f1_medio": null
+  }
+ },
+ "umbrales": {
+  "0.8": {
+   "alteradas_detectadas": 14,
+   "alteradas": 55,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.85": {
+   "alteradas_detectadas": 12,
+   "alteradas": 55,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.9": {
+   "alteradas_detectadas": 6,
+   "alteradas": 55,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.95": {
+   "alteradas_detectadas": 4,
+   "alteradas": 55,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  }
+ }
+}

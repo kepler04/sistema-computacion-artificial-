@@ -1,0 +1,13 @@
+# Capa 4 con GPU (añadido por el sistema; el Dockerfile original del zip es la versión CPU).
+# Requiere Docker con soporte NVIDIA (en Windows: Docker Desktop + WSL2 + driver NVIDIA reciente).
+FROM pytorch/pytorch:2.4.1-cuda11.8-cudnn9-runtime
+RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 git build-essential && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY requirements.txt .
+RUN grep -v '^torch' requirements.txt > req-sin-torch.txt && pip install --no-cache-dir -r req-sin-torch.txt
+COPY capa4 ./capa4
+COPY config.yaml .
+ENV CAPA4_MODELOS=/app/modelos CAPA4_CONFIG=/app/config.yaml CAPA4_DEVICE=cuda
+VOLUME ["/app/modelos"]
+EXPOSE 8000
+CMD ["uvicorn", "capa4.api:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]

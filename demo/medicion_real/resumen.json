@@ -1,0 +1,108 @@
+{
+ "model_version": "ffdn_oficial-B-it2000-s0-fusion_late-rescore0.5-cal2026-12-09",
+ "url": "http://127.0.0.1:8000",
+ "carpeta": "C:\\Users\\Lenovo\\Desktop\\SISTEMAS COMPUTACION ARTIFICIAL\\sistema\\demo",
+ "n": 20,
+ "dct_aproximada": 20,
+ "segundos_medio": 1.35,
+ "por_tipo": {
+  "autentica": {
+   "n": 5,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 0,
+   "iou_medio": null,
+   "f1_medio": null
+  },
+  "cantidad": {
+   "n": 2,
+   "a_revision": 0,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.472,
+   "f1_medio": 0.636
+  },
+  "copia_digito": {
+   "n": 2,
+   "a_revision": 0,
+   "principal_acierta": 1,
+   "con_mascara": 2,
+   "iou_medio": 0.13,
+   "f1_medio": 0.206
+  },
+  "empalme": {
+   "n": 1,
+   "a_revision": 1,
+   "principal_acierta": 1,
+   "con_mascara": 1,
+   "iou_medio": 0.791,
+   "f1_medio": 0.883
+  },
+  "fecha": {
+   "n": 2,
+   "a_revision": 2,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.661,
+   "f1_medio": 0.771
+  },
+  "linea_agregada": {
+   "n": 1,
+   "a_revision": 0,
+   "principal_acierta": 1,
+   "con_mascara": 1,
+   "iou_medio": 0.072,
+   "f1_medio": 0.135
+  },
+  "minima": {
+   "n": 3,
+   "a_revision": 0,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.351,
+   "f1_medio": 0.46
+  },
+  "precio": {
+   "n": 2,
+   "a_revision": 0,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.491,
+   "f1_medio": 0.567
+  },
+  "total": {
+   "n": 2,
+   "a_revision": 0,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.81,
+   "f1_medio": 0.894
+  }
+ },
+ "umbrales": {
+  "0.8": {
+   "alteradas_detectadas": 8,
+   "alteradas": 15,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.85": {
+   "alteradas_detectadas": 5,
+   "alteradas": 15,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.9": {
+   "alteradas_detectadas": 3,
+   "alteradas": 15,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.95": {
+   "alteradas_detectadas": 3,
+   "alteradas": 15,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  }
+ }
+}

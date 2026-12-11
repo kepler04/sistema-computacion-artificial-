@@ -1,0 +1,15 @@
+# Superposición para correr la Capa 4 real en la GPU NVIDIA.
+services:
+  capa4:
+    build:
+      context: ./capa4
+      dockerfile: Dockerfile.gpu
+    environment:
+      CAPA4_DEVICE: cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

@@ -1,0 +1,68 @@
+DOCUMENTOS DE PRUEBA PARA «SUBIR COMPROBANTE»
+
+Súbelos en orden desde la web (botón «Subir comprobante»). Los nombres no dicen la respuesta a propósito.
+Abajo está qué tiene cada uno y qué devolvió la Capa 4 REAL (modelo B afinado en RTM) al medirlo el 10-dic.
+Las máscaras con la zona alterada de verdad están en respuestas_mascaras/ (blanco = alterado).
+
+Origen: dataset original del equipo (RTM y AIForge, descargado de Drive) y boletas sintéticas de la demo.
+Las boletas peruanas son las únicas en las que la lectura del texto, las cuentas y el emisor (simulado) tienen sentido.
+
+prueba_01.jpg  (95 KB)
+   Qué es:   Boleta peruana de la demo: cambiaron el TOTAL; llegó por WhatsApp (JPEG 72)
+   Resultado: REVISAR (0,91), zona sobre el total; además las cuentas no cuadran y el emisor (simulado) registró otro total
+   Fuente:   demo/boletas/001_total.jpg
+
+prueba_02.png  (454 KB)
+   Qué es:   Recibo (CORD): cambiaron el total 100,000 -> 264,977. Es PNG: la Capa 3 lo pasa a JPEG 95
+   Resultado: REVISAR (0,99), zona sobre el total
+   Fuente:   dataset_original/AIForge_v2/imagenes/000000054.png
+
+prueba_03.jpg  (680 KB)
+   Qué es:   Documento AUTÉNTICO (RTM)
+   Resultado: SIN EVIDENCIA (0,00). No significa «auténtico»: el revisor decide
+   Fuente:   dataset_original/RTM/imagenes/good_1605.jpg
+
+prueba_04.png  (557 KB)
+   Qué es:   Recibo (WildReceipt): cambiaron el número de comprobante. PNG
+   Resultado: REVISAR (0,97), zona correcta
+   Fuente:   dataset_original/AIForge_v2/imagenes/000000264.png
+
+prueba_05.jpg  (76 KB)
+   Qué es:   Boleta peruana de la demo: cambiaron el precio de un producto
+   Resultado: SIN EVIDENCIA (0,89, justo bajo el umbral 0,90), pero la zona marcada cae en el precio y las cuentas no cuadran: el resumen lo advierte
+   Fuente:   demo/boletas/005_precio.jpg
+
+prueba_06.jpg  (300 KB)
+   Qué es:   Documento (RTM): texto tapado con otro (cover). JPEG original
+   Resultado: REVISAR (0,98), zona correcta
+   Fuente:   dataset_original/RTM/imagenes/cover_0893.jpg
+
+prueba_07.png  (667 KB)
+   Qué es:   Recibo (SROIE): cambiaron el número de registro de la empresa. PNG
+   Resultado: REVISAR (0,99), zona correcta
+   Fuente:   dataset_original/AIForge_v2/imagenes/000000514.png
+
+prueba_08.jpg  (101 KB)
+   Qué es:   Documento (RTM): texto insertado
+   Resultado: SIN EVIDENCIA (0,00): el modelo NO lo detecta (ninguna inserción de RTM se detectó). Sirve para mostrar el límite
+   Fuente:   dataset_original/RTM/imagenes/insert_0345.jpg
+
+prueba_09.jpg  (179 KB)
+   Qué es:   Documento (RTM): texto borrado y rellenado (inpaint)
+   Resultado: REVISAR (0,98), zona correcta
+   Fuente:   dataset_original/RTM/imagenes/inpaint_0776.jpg
+
+prueba_10.jpg  (338 KB)
+   Qué es:   Boleta peruana AUTÉNTICA de la demo
+   Resultado: SIN EVIDENCIA (0,00); cuentas y emisor cuadran
+   Fuente:   demo/boletas/good_007_autentica.jpg
+
+prueba_11.png  (2203 KB)
+   Qué es:   Formulario (XFUND): cambiaron una respuesta. PNG
+   Resultado: REVISAR (0,99), zona correcta
+   Fuente:   dataset_original/AIForge_v2/imagenes/000000592.png
+
+prueba_12.jpg  (409 KB)
+   Qué es:   Documento (RTM): texto borrado y rellenado
+   Resultado: SIN EVIDENCIA (0,86, bajo el umbral) pero marca la zona correcta: caso para que decida el revisor
+   Fuente:   dataset_original/RTM/imagenes/inpaint_0759.jpg

@@ -1,0 +1,100 @@
+{
+ "model_version": "ffdn_oficial-B-it2000-s0-fusion_late-rescore0.5-cal2026-12-09",
+ "url": "http://127.0.0.1:8000",
+ "carpeta": "..\\dataset_original",
+ "n": 40,
+ "dct_aproximada": 0,
+ "segundos_medio": 1.99,
+ "por_tipo": {
+  "AIForge_v2/cord": {
+   "n": 6,
+   "a_revision": 5,
+   "principal_acierta": 5,
+   "con_mascara": 6,
+   "iou_medio": 0.608,
+   "f1_medio": 0.683
+  },
+  "AIForge_v2/sroie": {
+   "n": 6,
+   "a_revision": 3,
+   "principal_acierta": 4,
+   "con_mascara": 4,
+   "iou_medio": 0.514,
+   "f1_medio": 0.58
+  },
+  "AIForge_v2/wildreceipt": {
+   "n": 6,
+   "a_revision": 5,
+   "principal_acierta": 5,
+   "con_mascara": 5,
+   "iou_medio": 0.7,
+   "f1_medio": 0.758
+  },
+  "AIForge_v2/xfund": {
+   "n": 2,
+   "a_revision": 2,
+   "principal_acierta": 2,
+   "con_mascara": 2,
+   "iou_medio": 0.719,
+   "f1_medio": 0.835
+  },
+  "RTM/cover": {
+   "n": 5,
+   "a_revision": 3,
+   "principal_acierta": 3,
+   "con_mascara": 4,
+   "iou_medio": 0.466,
+   "f1_medio": 0.56
+  },
+  "RTM/inpaint": {
+   "n": 5,
+   "a_revision": 1,
+   "principal_acierta": 2,
+   "con_mascara": 3,
+   "iou_medio": 0.336,
+   "f1_medio": 0.365
+  },
+  "RTM/insert": {
+   "n": 5,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 1,
+   "iou_medio": 0.0,
+   "f1_medio": 0.0
+  },
+  "autentica": {
+   "n": 5,
+   "a_revision": 0,
+   "principal_acierta": 0,
+   "con_mascara": 0,
+   "iou_medio": null,
+   "f1_medio": null
+  }
+ },
+ "umbrales": {
+  "0.8": {
+   "alteradas_detectadas": 22,
+   "alteradas": 35,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.85": {
+   "alteradas_detectadas": 21,
+   "alteradas": 35,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.9": {
+   "alteradas_detectadas": 19,
+   "alteradas": 35,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  },
+  "0.95": {
+   "alteradas_detectadas": 17,
+   "alteradas": 35,
+   "autenticas_marcadas": 0,
+   "autenticas": 5
+  }
+ }
+}
