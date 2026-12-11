@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [react()],
   server: { port: 5173, proxy },
   // `vite preview` sirve la web compilada (más rápida por internet) con el mismo reenvío al backend.
-  // Para compartirla con un túnel de Cloudflare (servir_para_companeros.ps1) se aceptan sus dominios *.trycloudflare.com;
+  // Para compartirla con un túnel de Cloudflare (iniciar.ps1) se aceptan sus dominios *.trycloudflare.com;
   // Vite rechaza cualquier otro nombre de host que no sea localhost.
   preview: { host: '127.0.0.1', port: 4173, strictPort: true, proxy, allowedHosts: ['.trycloudflare.com'] },
 })

@@ -40,12 +40,12 @@ Descomprime el zip en una carpeta local, por ejemplo `C:\SISTEMA_ALTERACIONES`. 
 
 ## 3. Instalar (una sola vez, tarda de 10 a 20 minutos)
 
-1. Abre la carpeta descomprimida en el Explorador.
+1. Abre en el Explorador la carpeta principal del sistema, la que contiene `instalar.ps1`.
 2. En la barra de direcciones escribe `powershell` y presiona Enter.
 3. En la ventana que se abre ejecuta:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\instalar_en_pc_nueva.ps1
+powershell -ExecutionPolicy Bypass -File .\instalar.ps1
 ```
 
 El script instala, en este orden:
@@ -63,14 +63,14 @@ Al final debe mostrar:
 
 En la misma carpeta:
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\servir_para_companeros.ps1
+powershell -ExecutionPolicy Bypass -File .\iniciar.ps1
 ```
 - Se abren tres ventanas: **Capa 4 REAL**, **Backend** y **Web**. Déjalas abiertas mientras uses el sistema.
 - La primera vez el modelo tarda unos 20 a 60 s en cargar.
 - Cuando termine, abre en el navegador: **http://127.0.0.1:4173**
 - Para apagar el sistema, cierra esas ventanas.
 
-Si `cloudflared` está instalado, el mismo script da además un link `https://….trycloudflare.com` para que otros entren desde su casa. Todo el detalle está en **`GUIA_DEL_TUNEL.md`**.
+Si `cloudflared` está instalado, el mismo script da además un link `https://….trycloudflare.com` para que otros entren desde su casa. Todo el detalle está en **[GUIA_DEL_TUNEL.md](GUIA_DEL_TUNEL.md)**.
 
 ## 5. Primer uso
 
@@ -103,9 +103,12 @@ Si `cloudflared` está instalado, el mismo script da además un link `https://�
 
 ## 7. Más documentación
 
+Todos estos documentos están en la carpeta `docs/`:
+
 | Archivo | Qué tiene |
 |---|---|
-| `INFORMACION_DEL_SISTEMA.md` | Qué hace el sistema y cómo funciona. |
-| `GUIA_DEL_TUNEL.md` | Cómo compartirlo con un link. |
-| `README.md` | Para desarrollar: cómo arrancar cada parte a mano, Docker con PostgreSQL, pruebas (`cd backend; python -m pytest -q`), cómo medir la IA (`python -m app.medir_capa4`) y los problemas conocidos de la Capa 4. |
-| `documentos_del_proyecto/` | Informe, especificación y contrato de integración de la Capa 4 (solo en el zip). |
+| [INFORMACION_DEL_SISTEMA.md](INFORMACION_DEL_SISTEMA.md) | Qué hace el sistema y cómo funciona. |
+| [GUIA_DEL_TUNEL.md](GUIA_DEL_TUNEL.md) | Cómo compartirlo con un link. |
+| [DESARROLLO.md](DESARROLLO.md) | Para desarrollar: cómo arrancar cada parte a mano, Docker con PostgreSQL, pruebas (`cd backend; python -m pytest -q`), cómo medir la IA (`python -m app.medir_capa4`) y los problemas conocidos de la Capa 4. |
+
+En el zip viene además `documentos_del_proyecto/`, con el informe, la especificación y el contrato de integración de la Capa 4.

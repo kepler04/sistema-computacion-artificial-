@@ -100,20 +100,34 @@ Las pruebas complementarias **no cambian** el veredicto de la IA: solo ayudan al
 
 ## Contenido de la carpeta
 
+```
+├── README.md              portada: qué es y cómo empezar
+├── instalar.ps1           instala todo (una sola vez)
+├── iniciar.ps1            arranca el sistema (y el link de Cloudflare si está instalado)
+├── docs/                  guías y documentación
+├── backend/               capas 1, 2, 3 y 5 + pruebas complementarias (FastAPI)
+├── frontend/              capa 6: la web del revisor (React)
+├── capa4/                 capa 4: la IA del equipo, sin cambios
+├── capa4_compat/          adaptadores de la capa 4 para Windows e inspección nivel por nivel
+├── capa4_simulada/        capa 4 de mentira, solo para desarrollar sin GPU
+├── docs_de_prueba/        comprobantes para subir y probar, con sus respuestas
+├── demo/                  boletas sintéticas de los tickets de reclamo
+├── mediciones/            resultados de medir la IA real
+└── datasets/              casos RTM y AIForge del equipo (solo en el zip)
+```
+
 | Carpeta o archivo | Qué es |
 |---|---|
-| `GUIA_DE_INSTALACION.md` | Cómo instalar y arrancar. |
-| `GUIA_DEL_TUNEL.md` | Cómo compartir el sistema con un link de Cloudflare. |
-| `README.md` | Detalle técnico para desarrollar: arranque a mano, Docker, pruebas y medición. |
-| `instalar_en_pc_nueva.ps1` | Instala todo, una sola vez. |
-| `servir_para_companeros.ps1` | Arranca el sistema y, si está `cloudflared`, saca un link para compartirlo. |
-| `backend/` | Capas 1, 2, 3 y 5, más las pruebas complementarias. La base de datos se crea sola en `backend/datos/`. |
-| `capa4/` | Núcleo de IA del equipo, sin cambios, con los pesos del modelo en `capa4/modelos/` (2 × 537 MB). |
+| `instalar.ps1` | Instala todo, una sola vez. |
+| `iniciar.ps1` | Arranca el sistema y, si está `cloudflared`, saca un link para compartirlo. |
+| `docs/` | Esta ficha, [la guía de instalación](GUIA_DE_INSTALACION.md), [la del túnel](GUIA_DEL_TUNEL.md) y [la de desarrollo](DESARROLLO.md). |
+| `backend/` | Capas 1, 2, 3 y 5, más las pruebas complementarias. La base de datos se crea sola en `backend/datos/`. Las 25 pruebas automáticas están en `backend/tests/` (`python -m pytest -q`). |
+| `frontend/` | La web del revisor. |
+| `capa4/` | Núcleo de IA del equipo, sin cambios. Los pesos del modelo van en `capa4/modelos/` (2 × 537 MB). |
 | `capa4_compat/` | Lectura de los coeficientes DCT en Windows y el servicio que muestra la red nivel por nivel. |
 | `capa4_simulada/` | Capa 4 de resultados inventados, solo para desarrollar sin GPU. Si se usa, el sistema avisa en rojo. |
-| `frontend/` | La web del revisor. |
-| `docs_de_prueba/` | 12 documentos de datasets reales y 17 boletas falsificadas de tiendas inventadas. Cada carpeta trae su `RESPUESTAS.txt` y sus máscaras. |
+| `docs_de_prueba/` | 12 documentos de datasets reales y, en `boletas_fraude/`, 17 boletas falsificadas de tiendas inventadas. Cada carpeta trae su `RESPUESTAS.txt` y sus máscaras. |
 | `demo/` | Boletas sintéticas de los tickets, con sus máscaras, y el registro del emisor simulado. |
-| `dataset_original/`, `dataset_prueba/` | Casos de RTM y AIForge del equipo, para medir la IA con `python -m app.medir_capa4`. Sus mediciones están en las carpetas `*_medicion*`. |
-| `backend/tests/` | Las 25 pruebas automáticas (`python -m pytest -q`). |
-| `docker-compose*.yml`, `Dockerfile` | Despliegue con Docker y PostgreSQL (configurado, sin probar todavía). |
+| `mediciones/` | Resultados de medir la IA real: un `resumen.json` y un `detalle.csv` por conjunto. Los que terminan en `_dct_aproximada` son de antes de leer los coeficientes reales del JPEG. |
+| `datasets/` | Casos de RTM y AIForge del equipo, para medir la IA con `python -m app.medir_capa4`. Solo vienen en el zip. |
+| `docker-compose*.yml` | Despliegue con Docker y PostgreSQL (configurado, sin probar todavía). |

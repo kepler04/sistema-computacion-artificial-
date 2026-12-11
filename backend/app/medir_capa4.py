@@ -3,7 +3,7 @@
     python -m app.medir_capa4                              # contra CAPA4_URL (por defecto http://127.0.0.1:8000)
     python -m app.medir_capa4 --url http://127.0.0.1:8001  # otra instancia
     python -m app.medir_capa4 --carpeta D:/rtm             # imágenes <id>.jpg + mascaras/<id>.png (good_* = auténtica)
-    python -m app.medir_capa4 --carpeta ../dataset_prueba --salida ../dataset_prueba_medicion   # con MANIFIESTO*.csv
+    python -m app.medir_capa4 --carpeta ../datasets/prueba --salida ../mediciones/dataset_prueba   # con MANIFIESTO*.csv
 
 Habla con la Capa 4 por el mismo contrato que usa el backend, así que mide la real o la simulada sin tocar su paquete.
 Por cada boleta compara lo que devuelve con lo que se sabe que se hizo (demo/verdad.json y la máscara):

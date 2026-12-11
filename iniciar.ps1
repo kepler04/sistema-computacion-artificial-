@@ -1,6 +1,6 @@
-# Comparte el sistema con tus companeros por un link de Cloudflare (tunel rapido: sin cuenta, sin abrir puertos).
+# Arranca el sistema en esta PC y, si esta cloudflared, lo comparte con un link (tunel rapido: sin cuenta, sin abrir puertos).
 #
-#   powershell -ExecutionPolicy Bypass -File .\servir_para_companeros.ps1
+#   powershell -ExecutionPolicy Bypass -File .\iniciar.ps1
 #
 # 1. Levanta lo que no este corriendo: Capa 4 (la real si estan el modelo y torch; si no, la simulada; puerto 8000),
 #    backend (8080) y la web compilada (4173).

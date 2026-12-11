@@ -6,7 +6,7 @@ Sin jpegio aproxima los coeficientes DCT recalculándolos desde los píxeles (`d
 Con este adaptador lee los coeficientes cuantizados REALES del archivo, como el repositorio oficial.
 
 No se instala en el sistema ni modifica el paquete de la Capa 4: solo se carga si esta carpeta está en PYTHONPATH
-del proceso de la Capa 4 (lo hace servir_para_companeros.ps1). Formato igual que jpegio:
+del proceso de la Capa 4 (lo hace iniciar.ps1). Formato igual que jpegio:
   - coef_arrays[c]: matriz 2D (bloques_alto*8, bloques_ancho*8); el coeficiente (u, v) del bloque (i, j) está en [8i+u, 8j+v]
   - quant_tables[k]: tabla 8x8 [u, v]; la del componente c es quant_tables[quant_tbl_no[c]]
 Comprobado: coincide al 100 % con la DCT calculada a mano sobre los píxeles (ver README, «Capa 4 real»).

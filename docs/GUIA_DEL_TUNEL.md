@@ -13,7 +13,7 @@ Desde internet solo se llega a la web. El backend y la IA solo escuchan en `127.
 
 ## 1. Requisitos
 
-- El sistema ya instalado en esa PC, siguiendo `GUIA_DE_INSTALACION.md`.
+- El sistema ya instalado en esa PC, siguiendo [GUIA_DE_INSTALACION.md](GUIA_DE_INSTALACION.md).
 - `cloudflared`, que se instala una sola vez:
   ```powershell
   winget install --id Cloudflare.cloudflared
@@ -24,7 +24,7 @@ Desde internet solo se llega a la web. El backend y la IA solo escuchan en `127.
 
 En la carpeta del sistema:
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\servir_para_companeros.ps1
+powershell -ExecutionPolicy Bypass -File .\iniciar.ps1
 ```
 El script:
 1. Levanta lo que no esté corriendo, cada parte en su propia ventana: la **Capa 4 REAL** (8000), que precalienta antes de seguir; el **Backend** (8080) y la **Web compilada** (4173).
@@ -64,7 +64,7 @@ En la ventana del túnel presiona **Ctrl+C**: el link deja de existir. Después 
 
 ## 6. Hacerlo a mano (sin el script)
 
-Con la Capa 4, el backend y la web ya corriendo (ver `README.md`):
+Con la Capa 4, el backend y la web ya corriendo (ver [DESARROLLO.md](DESARROLLO.md)):
 ```powershell
 cd frontend; npm run build; npx vite preview          # web compilada en http://127.0.0.1:4173
 cloudflared tunnel --url http://127.0.0.1:4173        # en otra ventana; el link aparece en sus mensajes

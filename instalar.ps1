@@ -1,5 +1,5 @@
 ﻿# Instala todo lo que el sistema necesita en una PC nueva con Windows (una sola vez).
-#   powershell -ExecutionPolicy Bypass -File .\instalar_en_pc_nueva.ps1
+#   powershell -ExecutionPolicy Bypass -File .\instalar.ps1
 # Requisitos previos: Python 3.11 o 3.12 (64 bits) y Node 20 o superior en el PATH.
 # Para la Capa 4 real hace falta una GPU NVIDIA con su controlador. Sin GPU funciona en CPU, más lento.
 # Necesita internet para bajar los paquetes (los pesos del modelo ya vienen en capa4/modelos/).
@@ -40,4 +40,4 @@ if ($faltan) { Write-Host "FALTAN los pesos en capa4\modelos: $($faltan -join ',
 else { Write-Host 'Pesos del modelo: ok' -ForegroundColor Green }
 
 Write-Host "`nListo. Para arrancar todo (y, si quieres, el link para el equipo):" -ForegroundColor Green
-Write-Host '  powershell -ExecutionPolicy Bypass -File .\servir_para_companeros.ps1'
+Write-Host '  powershell -ExecutionPolicy Bypass -File .\iniciar.ps1'
