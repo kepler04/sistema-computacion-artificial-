@@ -14,6 +14,9 @@
 
 $ErrorActionPreference = 'Stop'
 $raiz = $PSScriptRoot
+# Si hay un entorno virtual .venv en la raiz, todo (y las ventanas que se abren) usa su python.
+$venv = Join-Path $raiz '.venv\Scripts'
+if (Test-Path (Join-Path $venv 'python.exe')) { $env:PATH = "$venv;$env:PATH"; $env:VIRTUAL_ENV = Split-Path $venv }
 
 function Test-Puerto([int]$puerto) {
     [bool](Get-NetTCPConnection -LocalPort $puerto -State Listen -ErrorAction SilentlyContinue)
